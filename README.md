@@ -1,16 +1,72 @@
-## Hi there 👋
+</>markdown
+# Hi, I'm Mohamed Keyse Jama
 
-<!--
-**daily-auto-update/daily-auto-update** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## IT Support Technician | Service Desk Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I am building practical IT Support skills through hands-on home lab projects, focusing on Windows environments, system administration, networking, and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🖥️ IT Support Home Lab Projects
+
+### 🔹 Windows 11 VirtualBox IT Lab
+- Built a virtual IT support environment using Oracle VirtualBox
+- Installed and configured Windows 11
+- Managed virtual machines, networking, and documentation
+
+### 🔹 Windows Server 2022 Active Directory Lab
+- Installed and configured Windows Server 2022
+- Created Domain Controller (DC01)
+- Configured Active Directory Domain Services
+- Created users, groups, and Organizational Units
+- Configured DNS and Group Policy
+- Completed DNS and network verification using:
+  - nslookup
+  - ping
+
+## 🛠️ Technical Skills
+
+**Operating Systems**
+- Windows 11
+- Windows Server 2022
+- Linux Fundamentals
+
+**Microsoft Technologies**
+- Active Directory
+- DNS
+- Group Policy
+- Microsoft 365 Administration
+- Microsoft Entra ID
+
+**Networking**
+- TCP/IP
+- IP Addressing
+- DHCP
+- DNS Troubleshooting
+- Network Troubleshooting
+
+**Tools**
+- VirtualBox
+- PowerShell
+- Wireshark
+- Nmap
+- GitHub
+
+## Featured Project
+
+ IT Support Home Lab Portfolio  
+Hands-on documentation of Windows, Server, Active Directory, DNS, Networking, and IT Support projects.
+
+##  Certifications & Learning
+
+- Google IT Support Professional Certificate
+- CompTIA A+ Training
+- Microsoft Windows Server Labs
+- Microsoft 365 Administration Labs
+
+##  Connect With Me
+
+LinkedIn: www.linkedin.com/in/mohamed-keyse-jama-aa1565163
+
+---
+
+Always learning, building, and improving my IT Support skills
+
